@@ -1,0 +1,5 @@
+# As secrets.txt contains sensitive information like API keys, passwords, we will ignore it.
+secrets.txt
+# If we use * before any file extension, all files with that extension will be ignored by Git, Here all JavaScript files will be ignored. 
+*.js 
+# We can ignore entire directories by specifying the directory name followed by a slash.
